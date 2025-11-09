@@ -1,0 +1,22 @@
+# Root .gitignore for Bane Migration Tool
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Project specific
+*.log
+.env
+.env.local
+
+# Don't ignore the plan file
+!migration-tool-implementation.plan.md
+
